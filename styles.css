@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+body {
+    font-family: "Jim Nightshade", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: #4af166;
+    background-color: #000000;
+    padding: 16px 20px 40px; 
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+.site-header {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px;
+    text-align: center;
+}
+.site-header h1 {
+    font-size: 5rem;
+    font-family: "Manufacturing Consent", system-ui;
+    font-weight: 300;
+    text-align: center;
+    font-style: normal;
+    line-height: 1.05;
+    color: #4af166;
+}
+
+.story-content h2 {
+    font-family: "Jacquard 12", system-ui;
+    font-size: 3rem;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color: #4af166;
+}
+
+.header-nav a:hover {
+    color: #bdfdc8;
+}
+
+.story-content {
+    max-width: 65ch;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.page-nav {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 8px;
+}
+
+.page-nav a {
+    font-family: "Jacquard 12", system-ui;
+    font-size: 3rem;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: none;
+    color: #4af166;
+}
+
+.page-nav a:hover {
+    color: #bdfdc8;
+}
